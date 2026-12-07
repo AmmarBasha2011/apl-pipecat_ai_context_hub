@@ -1,0 +1,20 @@
+{
+  "name": "pipecat_ai_context_hub",
+  "package": "pipecat-ai-context-hub",
+  "version": "1.0.0",
+  "title": "مكتبة pipecat_ai_context_hub — مكتبة pipecat_context_hub للغة APL للغة APL",
+  "description": "مكتبة pipecat_context_hub للغة APL. كلمات عربية للغة APL تلف حزمة pipecat_context_hub.",
+  "entry": "pipecat_ai_context_hub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipecat-ai-context-hub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipecat_ai_context_hub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipecat_ai_context_hub"
+}
