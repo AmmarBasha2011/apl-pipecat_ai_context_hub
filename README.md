@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pipecat_ai_context_hub للغة APL
 
 مكتبة pipecat_context_hub للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pipecat_context_hub`.
